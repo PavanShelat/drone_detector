@@ -1,0 +1,95 @@
+# -------------------------------
+# Python cache and build files
+# -------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.dll
+
+# Virtual environment
+drone_env/
+.venv/
+env/
+venv/
+
+# VS Code settings
+.vscode/
+.settings/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+output.log
+
+# -------------------------------
+# YOLOv8 training artifacts
+# -------------------------------
+runs/
+**/runs/
+results/
+outputs/
+weights/
+inference/
+exp*/
+
+# -------------------------------
+# Model checkpoints
+# -------------------------------
+*.pt
+*.onnx
+*.engine
+*.mlmodel
+*.tflite
+
+# Do NOT upload trained models
+models/
+models/best.pt
+models/last.pt
+models/exported/
+models/*.pt
+
+# -------------------------------
+# Datasets (large files)
+# -------------------------------
+dataset/
+datasets/
+data/
+*.zip
+*.tar.gz
+*.rar
+
+# YOLO cache
+*.cache
+
+# --------------------------------
+# Jupyter / Colab files (optional)
+# --------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# --------------------------------
+# OS generated files
+# --------------------------------
+ehthumbs.db
+Icon?
+desktop.ini
+
+# --------------------------------
+# Exclude predictions and temp files
+# --------------------------------
+temp/
+tmp/
+*.tmp
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
